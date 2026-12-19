@@ -1,6 +1,6 @@
 # Hi 👋, I'm Asoh Yannick A 
 
-### Senior Full Stack Java Developer
+### Full Stack Software Developer | Java | Spring Boot | Angular | Flutter | Docker | Kafka | Keycloak | AWS | Enterprise Web & Mobile Applications
 
 - 🔭 I'm currently working on **Architecting microservices with Java, Spring Boot, RESTful APIs, Spring Data JPA, PostgreSQL, Spring Security, JWT, Keycloak, Spring Cloud, Spring AI, Kafka, RabbitMQ, Docker, Git and API integrations**
 
